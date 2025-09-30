@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.17.1"/>
+    <errors>
+        <error id="containerOutOfBounds" severity="error" msg="Out of bounds access in expression &apos;numAlpha[i]&apos;" verbose="Out of bounds access in expression &apos;numAlpha[i]&apos;" cwe="398" file0="prj1/src/modAlphaCipher.cpp">
+            <location file="prj1/src/modAlphaCipher.cpp" line="9" column="26" info="Access out of bounds"/>
+            <location file="prj1/src/modAlphaCipher.cpp" line="8" column="25" info="Assuming that condition &apos;i&lt;=numAlpha.size()&apos; is not redundant"/>
+            <symbol>numAlpha</symbol>
+        </error>
+        <error id="containerOutOfBounds" severity="error" msg="Out of bounds access in expression &apos;work[i]&apos;" verbose="Out of bounds access in expression &apos;work[i]&apos;" cwe="398" file0="prj1/src/modAlphaCipher.cpp">
+            <location file="prj1/src/modAlphaCipher.cpp" line="20" column="24" info="Access out of bounds"/>
+            <location file="prj1/src/modAlphaCipher.cpp" line="19" column="25" info="Assuming that condition &apos;i&lt;=work.size()&apos; is not redundant"/>
+            <symbol>work</symbol>
+        </error>
+        <error id="containerOutOfBounds" severity="error" msg="Out of bounds access in expression &apos;work[i]&apos;" verbose="Out of bounds access in expression &apos;work[i]&apos;" cwe="398" file0="prj1/src/modAlphaCipher.cpp">
+            <location file="prj1/src/modAlphaCipher.cpp" line="30" column="24" info="Access out of bounds"/>
+            <location file="prj1/src/modAlphaCipher.cpp" line="29" column="25" info="Assuming that condition &apos;i&lt;=work.size()&apos; is not redundant"/>
+            <symbol>work</symbol>
+        </error>
+        <error id="stlOutOfBounds" severity="error" msg="When i==numAlpha.size(), numAlpha[i] is out of bounds." verbose="When i==numAlpha.size(), numAlpha[i] is out of bounds." cwe="788" file0="prj1/src/modAlphaCipher.cpp">
+            <location file="prj1/src/modAlphaCipher.cpp" line="9" column="26"/>
+            <symbol>numAlpha</symbol>
+        </error>
+        <error id="stlOutOfBounds" severity="error" msg="When i==work.size(), work[i] is out of bounds." verbose="When i==work.size(), work[i] is out of bounds." cwe="788" file0="prj1/src/modAlphaCipher.cpp">
+            <location file="prj1/src/modAlphaCipher.cpp" line="20" column="13"/>
+            <symbol>work</symbol>
+        </error>
+        <error id="stlOutOfBounds" severity="error" msg="When i==work.size(), work[i] is out of bounds." verbose="When i==work.size(), work[i] is out of bounds." cwe="788" file0="prj1/src/modAlphaCipher.cpp">
+            <location file="prj1/src/modAlphaCipher.cpp" line="30" column="13"/>
+            <symbol>work</symbol>
+        </error>
+    </errors>
+</results>

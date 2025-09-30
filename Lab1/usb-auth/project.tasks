@@ -1,0 +1,6 @@
+pvs-studio.com/en/docs/warnings/:1:1: error: Help: The documentation for all analyzer warnings is available here: https://pvs-studio.com/en/docs/warnings/.
+/home/andrew/Desktop/RPBO/Lab1/usb-auth/src/pam_usb.cpp:30:1: warning: V547 Expression 'Result.Value = 0' is always false.
+/home/andrew/Desktop/RPBO/Lab1/usb-auth/src/pam_usb.cpp:30:1: warning: V559 Suspicious assignment inside the conditional expression of 'if' statement: Result.Value = 0.
+/home/andrew/Desktop/RPBO/Lab1/usb-auth/src/sources/Authentication.cpp:138:1: error: V789 Iterators for the 'devices' container, used in the range-based for loop, become invalid upon the call of the 'pop_back' function.
+/home/andrew/Desktop/RPBO/Lab1/usb-auth/src/sources/Data.cpp:23:1: error: V1053 Calling the 'initializeData' virtual function in the constructor may lead to unexpected result at runtime.
+/home/andrew/Desktop/RPBO/Lab1/usb-auth/src/sources/Data.cpp:44:1: error: V1053 Calling the 'initializeData' virtual function in the constructor may lead to unexpected result at runtime.
