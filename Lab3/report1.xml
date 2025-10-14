@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.17.1"/>
+    <errors>
+        <error id="noCopyConstructor" severity="warning" msg="Class &apos;Authentication&apos; does not have a copy constructor which is recommended since it has dynamic memory/resource allocation(s)." verbose="Class &apos;Authentication&apos; does not have a copy constructor which is recommended since it has dynamic memory/resource allocation(s)." cwe="398" file0="usb-auth/src/pam_usb.cpp">
+            <location file="usb-auth/src/sources/Authentication.cpp" line="40" column="5"/>
+            <symbol>Authentication</symbol>
+        </error>
+        <error id="noOperatorEq" severity="warning" msg="Class &apos;Authentication&apos; does not have a operator= which is recommended since it has dynamic memory/resource allocation(s)." verbose="Class &apos;Authentication&apos; does not have a operator= which is recommended since it has dynamic memory/resource allocation(s)." cwe="398" file0="usb-auth/src/pam_usb.cpp">
+            <location file="usb-auth/src/sources/Authentication.cpp" line="40" column="5"/>
+            <symbol>Authentication</symbol>
+        </error>
+        <error id="nullPointer" severity="error" msg="Null pointer dereference" verbose="Null pointer dereference" cwe="476" file0="usb-auth/src/pam_usb.cpp">
+            <location file="usb-auth/src/sources/VerifierSchemes.cpp" line="47" column="12" info="Null pointer dereference"/>
+        </error>
+        <error id="nullPointer" severity="error" msg="Null pointer dereference" verbose="Null pointer dereference" cwe="476" file0="usb-auth/src/pam_usb.cpp">
+            <location file="usb-auth/src/sources/VerifierSchemes.cpp" line="68" column="16" info="Null pointer dereference"/>
+        </error>
+        <error id="nullPointer" severity="error" msg="Null pointer dereference" verbose="Null pointer dereference" cwe="476" file0="usb-auth/src/pam_usb.cpp">
+            <location file="usb-auth/src/sources/Authentication.cpp" line="84" column="12" info="Null pointer dereference"/>
+        </error>
+        <error id="nullPointer" severity="error" msg="Null pointer dereference" verbose="Null pointer dereference" cwe="476" file0="usb-auth/src/pam_usb.cpp">
+            <location file="usb-auth/src/sources/Authentication.cpp" line="145" column="12" info="Null pointer dereference"/>
+        </error>
+        <error id="invalidContainerLoop" severity="error" msg="Calling &apos;pop_back&apos; while iterating the container is invalid." verbose="Calling &apos;pop_back&apos; while iterating the container is invalid." cwe="664" file0="usb-auth/src/pam_usb.cpp">
+            <location file="usb-auth/src/sources/Authentication.cpp" line="138" column="21"/>
+            <location file="usb-auth/src/sources/Authentication.cpp" line="136" column="9" info="Iterating container here."/>
+        </error>
+    </errors>
+</results>

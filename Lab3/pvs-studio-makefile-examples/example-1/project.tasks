@@ -1,0 +1,4 @@
+pvs-studio.com/en/docs/warnings/	1	err	Help: The documentation for all analyzer warnings is available here: https://pvs-studio.com/en/docs/warnings/.
+/home/andrew/Desktop/RPBO/Lab1/pvs-studio-makefile-examples/example-1/lib.cpp	9	err	V501 There are identical sub-expressions to the left and to the right of the '==' operator: a == a
+/home/andrew/Desktop/RPBO/Lab1/pvs-studio-makefile-examples/example-1/lib.cpp	8	warn	V751 Parameter 'b' is not used inside function body.
+/home/andrew/Desktop/RPBO/Lab1/pvs-studio-makefile-examples/example-1/main.cpp	6	err	V501 There are identical sub-expressions to the left and to the right of the '!=' operator: argc != argc

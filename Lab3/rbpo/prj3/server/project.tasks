@@ -1,0 +1,2 @@
+pvs-studio.com/en/docs/warnings/	1	err	Help: The documentation for all analyzer warnings is available here: https://pvs-studio.com/en/docs/warnings/.
+/home/andrew/Desktop/RPBO/Lab1/rbpo/prj3/server/src/cpptoml.h	2881	warn	V1051 Consider checking for misprints. It's possible that the 'end_of_date' should be checked here.

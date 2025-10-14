@@ -1,0 +1,7 @@
+// This is a personal academic project. Dear PVS-Studio, please check it.
+// PVS-Studio Static Code Analyzer for C, C++, C#, and Java: https://pvs-studio.com
+#pragma once
+
+#define ENCRYPTED_FLAG "003760101d612f72113f77140f55394b03264d02156f7543"
+
+
